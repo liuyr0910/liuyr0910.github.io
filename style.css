@@ -83,12 +83,6 @@ main.page { padding-bottom: 2.5rem; }
 }
 .paper-image:hover { border-color: var(--link); }
 .paper-image img { display: block; width: 100%; height: auto; }
-.paper-list figcaption {
-  margin-top: .3rem;
-  color: var(--muted);
-  font-size: .8rem;
-  text-align: center;
-}
 @media (max-width: 660px) {
   .paper-list li { grid-template-columns: 1fr; gap: .85rem; }
   .paper-list .citation { grid-row: 1; }
