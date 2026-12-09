@@ -31,7 +31,6 @@ h1, h2, h3, h4, p { margin: 0; }
 h1 { font-size: clamp(2.15rem, 4vw, 2.65rem); font-weight: 600; line-height: 1.2; letter-spacing: -.025em; }
 .zh-name { margin-left: .4rem; font-size: .68em; font-weight: 500; letter-spacing: normal; }
 .profile p { margin: .8rem 0; }
-.profile .affiliation { margin-top: .45rem; color: var(--muted); }
 section[id] { padding-top: 2.35rem; }
 h2 { font-size: 1.5rem; font-weight: 600; line-height: 1.4; border-bottom: 1px solid var(--line); padding-bottom: .36rem; margin-bottom: 1.15rem; }
 h2 small { font-size: 1rem; font-weight: 400; margin-left: .55rem; color: var(--muted); }
@@ -53,8 +52,7 @@ main.page { padding-bottom: 2.5rem; }
   .page { width: calc(100% - 2.4rem); }
   .profile { display: block; padding-top: 1.8rem; }
   .portrait { float: right; width: clamp(5.2rem, 24vw, 7rem); aspect-ratio: 1; margin: 0 0 .6rem 1rem; }
-  .profile .affiliation { margin-right: calc(clamp(5.2rem, 24vw, 7rem) + 1rem); }
-  .profile p:nth-of-type(2) { clear: both; }
+  .profile h1 + p { clear: both; }
   h1 { font-size: 2.15rem; }
   .zh-name { display: inline-block; font-size: 1.3rem; margin-left: 0; }
   .entry { display: block; }
